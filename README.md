@@ -20,11 +20,9 @@ A closer look at gas, oil and petcoke. Together they make up about 22% of the ge
 
 Where the plants are and how big they are. Three Gorges Dam is the largest one, at 22,500 MW.
 
-## Something I had to fix
+## How I handled the data
 
-My first version showed totals that were too high. The data has both reported and estimated generation, and I was adding the two together. I was also counting a plant's capacity once for every year.
-
-Now each plant has one value per year (the reported one, or the estimate if nothing was reported), and capacity is counted once. It taught me to check a total against the raw data before trusting it.
+The data has both reported and estimated generation. To avoid counting anything twice, each plant has one value per year: the reported figure, or the estimate if nothing was reported. Each plant's capacity is also counted only once.
 
 ## What I used
 
